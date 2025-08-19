@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhe Conosco - Soluthi Energy</title>
+    <meta name="description" content="Faça parte da revolução da energia solar. Trabalhe na Soluthi Energy e construa um futuro mais sustentável.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .careers-page {
+            min-height: 100vh;
+            background: #002B5C;
+            color: white;
+        }
+        .careers-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 43, 92, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 40;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 1rem 2rem;
+        }
+        .careers-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .back-link {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .back-link:hover {
+            color: #F26522;
+        }
+        .hero-section {
+            padding: 8rem 2rem 5rem;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero-title {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: #9ca3af;
+            margin-bottom: 2rem;
+            max-width: 48rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .culture-section {
+            background: #001A3D;
+            padding: 5rem 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .title-underline {
+            width: 6rem;
+            height: 4px;
+            background: #F26522;
+            margin: 0 auto 4rem;
+        }
+        .culture-placeholder {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 0.5rem;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .placeholder-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #F26522;
+            margin-bottom: 1rem;
+        }
+        .placeholder-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .placeholder-line {
+            height: 1rem;
+            background: #6b7280;
+            border-radius: 0.25rem;
+            animation: pulse 2s infinite;
+        }
+        .placeholder-line:nth-child(2) { width: 83.33%; }
+        .placeholder-line:nth-child(3) { width: 80%; }
+        .placeholder-line:nth-child(4) { width: 75%; }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .benefit-card {
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .benefit-card:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .benefit-icon {
+            width: 4rem;
+            height: 4rem;
+            background: #F26522;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            transition: all 0.3s ease;
+        }
+        .benefit-card:hover .benefit-icon {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(242, 101, 34, 0.3);
+        }
+        .benefit-title {
+            font-size: 1.125rem;
+            font-weight: bold;
+            color: #F26522;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+        .benefit-card:hover .benefit-title {
+            color: #ff7a47;
+        }
+        .benefit-description {
+            font-size: 0.875rem;
+            color: #9ca3af;
+        }
+        .jobs-section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .job-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .job-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+        .job-badge {
+            background: #F26522;
+            padding: 0.5rem 1rem;
+            border-radius: 1rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        .job-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1rem;
+        }
+        .btn-details {
+            background: #F26522;
+            color: white;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-details:hover {
+            background: #e55a1f;
+            transform: scale(1.05);
+        }
+        .contact-section {
+            background: #001A3D;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+        .btn-primary {
+            background: #F26522;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 2rem;
+            font-weight: bold;
+            font-size: 1.125rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: #e55a1f;
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 20px 40px rgba(242, 101, 34, 0.4);
+        }
+        .footer {
+            background: #001A3D;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-title {
+            color: #F26522;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        .social-link {
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .social-link:hover {
+            color: #F26522;
+            transform: scale(1.25) translateY(-2px);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 50;
+        }
+        .whatsapp-btn {
+            background: #22c55e;
+            color: white;
+            width: 3.5rem;
+            height: 3.5rem;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-btn:hover {
+            background: #16a34a;
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            animation: none;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2rem; }
+            .section-title { font-size: 2rem; }
+            .benefits-grid { grid-template-columns: 1fr; }
+            .job-header { flex-direction: column; gap: 1rem; }
+            .job-footer { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="careers-page">
+        <!-- Header -->
+        <header class="careers-header">
+            <nav class="careers-nav">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <a href="index.html" class="back-link">
+                        <span>←</span>
+                        <span>Voltar</span>
+                    </a>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-g4uqImPzVsqQHkcJxlaE1nOnVQWdDZ.png" alt="Soluthi Energy" style="height: 3rem;">
+                </div>
+                <a href="simule-seu-projeto.html" class="btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.875rem;">
+                    SIMULE SEU PROJETO
+                </a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">
+                Trabalhe <span style="color: #F26522;">Conosco</span>
+            </h1>
+            <p class="hero-subtitle">
+                Faça parte da revolução da energia solar e construa um futuro mais sustentável
+            </p>
+        </section>
+
+        <!-- Company Culture Section -->
+        <section class="culture-section">
+            <div>
+                <h2 class="section-title">
+                    Por que trabalhar na <span style="color: #F26522;">Soluthi Energy</span>?
+                </h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Culture Placeholder -->
+            <div class="culture-placeholder">
+                <h3 class="placeholder-title">Nossa Cultura</h3>
+                <div class="placeholder-lines">
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line"></div>
+                </div>
+                <p style="font-size: 0.875rem; color: #F26522; margin-top: 1rem; font-style: italic;">
+                    * Descrição da cultura da empresa será adicionada aqui
+                </p>
+            </div>
+
+            <!-- Benefits Grid -->
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-6h3v6h2v-6h3l1 4h-2l4 2 1-4h2c.6 0 1-.4 1-1V9c0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1v4c0 .6.4 1 1 1h2v4H4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Equipe Unida</h3>
+                    <p class="benefit-description">Trabalhe com profissionais apaixonados por energia sustentável em um ambiente colaborativo</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Crescimento Profissional</h3>
+                    <p class="benefit-description">Oportunidades contínuas de desenvolvimento profissional e pessoal na área de energia renovável</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Reconhecimento e Valorização</h3>
+                    <p class="benefit-description">Valorizamos e reconhecemos o talento, dedicação e contribuições de cada membro da equipe</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Flexibilidade e Equilíbrio</h3>
+                    <p class="benefit-description">Ambiente de trabalho flexível que valoriza o equilíbrio entre vida pessoal e profissional</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Job Openings Section -->
+        <section class="jobs-section">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 class="section-title">
+                    Vagas <span style="color: #F26522;">Disponíveis</span>
+                </h2>
+                <p style="color: #9ca3af; font-size: 1.125rem;">Encontre a oportunidade perfeita para sua carreira</p>
+            </div>
+
+            <!-- Job Placeholders -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="placeholder-line" style="width: 12rem; margin-bottom: 0.5rem;"></div>
+                        <div class="placeholder-line" style="width: 8rem;"></div>
+                    </div>
+                    <div class="job-badge">Nova</div>
+                </div>
+                <div class="placeholder-lines" style="margin-bottom: 1rem;">
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line" style="width: 83.33%;"></div>
+                    <div class="placeholder-line" style="width: 80%;"></div>
+                </div>
+                <div class="job-footer">
+                    <div class="placeholder-line" style="width: 6rem;"></div>
+                    <button class="btn-details">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="placeholder-line" style="width: 14rem; margin-bottom: 0.5rem;"></div>
+                        <div class="placeholder-line" style="width: 7rem;"></div>
+                    </div>
+                    <div class="job-badge">Nova</div>
+                </div>
+                <div class="placeholder-lines" style="margin-bottom: 1rem;">
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line" style="width: 80%;"></div>
+                    <div class="placeholder-line" style="width: 83.33%;"></div>
+                </div>
+                <div class="job-footer">
+                    <div class="placeholder-line" style="width: 8rem;"></div>
+                    <button class="btn-details">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="placeholder-line" style="width: 11rem; margin-bottom: 0.5rem;"></div>
+                        <div class="placeholder-line" style="width: 9rem;"></div>
+                    </div>
+                    <div class="job-badge">Nova</div>
+                </div>
+                <div class="placeholder-lines" style="margin-bottom: 1rem;">
+                    <div class="placeholder-line"></div>
+                    <div class="placeholder-line" style="width: 75%;"></div>
+                    <div class="placeholder-line" style="width: 83.33%;"></div>
+                </div>
+                <div class="job-footer">
+                    <div class="placeholder-line" style="width: 7rem;"></div>
+                    <button class="btn-details">Ver Detalhes</button>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <p style="font-size: 0.875rem; color: #F26522; font-style: italic;">
+                    * Vagas específicas serão adicionadas aqui
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div style="max-width: 64rem; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; font-weight: bold; margin-bottom: 1.5rem;">
+                    Não encontrou a vaga ideal?
+                </h2>
+                <p style="color: #9ca3af; font-size: 1.125rem; margin-bottom: 2rem;">
+                    Envie seu currículo e faça parte do nosso banco de talentos
+                </p>
+                <button class="btn-primary" onclick="alert('Funcionalidade será implementada em breve!')">
+                    ENVIAR CURRÍCULO
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-7TFtpICtbZWuxOkH6nEl0trMIgTKCi.png" alt="Soluthi Energy" style="height: 3rem; margin-bottom: 1rem;">
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Contatos</h3>
+                    <p style="font-size: 0.875rem; cursor: pointer; transition: color 0.3s ease;" onmouseover="this.style.color='#F26522'" onmouseout="this.style.color='white'">
+                        contato@soluthienergy.com.br
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Redes sociais</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.367-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.097.118.112.221.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.746-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-12.013C24.007 5.367 18.641.001.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- WhatsApp Float Button -->
+        <div class="whatsapp-float">
+            <button class="whatsapp-btn" onclick="alert('WhatsApp será integrado em breve!')">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</body>
+</html>

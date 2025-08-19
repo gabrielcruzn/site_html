@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluthi Energy - Energia Solar Inteligente</title>
+    <meta name="description" content="Mais que energia! Uma marca inteligente para um consumidor de Energia Inteligente. +6.000 usinas instaladas, +35.000 kWp de potência.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-g4uqImPzVsqQHkcJxlaE1nOnVQWdDZ.png" alt="Soluthi Energy" class="logo">
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="#inicio" class="nav-link">Início</a>
+                    <a href="#sobre" class="nav-link">Sobre nós</a>
+                    <a href="#unidades" class="nav-link">Unidades</a>
+                    <a href="trabalhe-conosco.html" class="nav-link">Trabalhe Conosco</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+                <a href="simule-seu-projeto.html" class="btn-primary">SIMULE SEU PROJETO</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-subtitle">Mais que energia!</p>
+                    <h1 class="hero-title">
+                        Uma marca inteligente para um consumidor de 
+                        <span class="text-white">Energia Inteligente.</span>
+                    </h1>
+                </div>
+                <div class="hero-video">
+                    <div class="video-container" id="videoContainer">
+                        <div class="video-placeholder">
+                            <div class="play-button">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="video-controls">
+                            <div class="controls-left">
+                                <button class="control-btn" id="playBtn">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </button>
+                                <span class="time-display">--:--</span>
+                            </div>
+                            <div class="controls-right">
+                                <button class="control-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                                    </svg>
+                                </button>
+                                <button class="control-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                    </svg>
+                                </button>
+                                <button class="control-btn" id="fullscreenBtn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="statistics">
+                <div class="stat-item">
+                    <div class="stat-number">+de 6.000</div>
+                    <div class="stat-label">Usinas Instaladas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">+de 35.000 <span class="stat-unit">kWp</span></div>
+                    <div class="stat-label">Potência Instalada</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">R$ 36Milhões</div>
+                    <div class="stat-label">+de 36Milhões em Economia Contínua</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Energy Savings Section -->
+    <section id="unidades" class="energy-savings">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Uma nova maneira de</p>
+                <h2 class="section-title">ECONOMIZAR ENERGIA E DINHEIRO</h2>
+            </div>
+
+            <div class="energy-grid">
+                <div class="energy-card">
+                    <div class="energy-icon">
+                        <div class="sun-icon"></div>
+                    </div>
+                    <h3 class="energy-title">De manhã</h3>
+                    <p class="energy-description">
+                        O sistema solar começa a gerar energia elétrica a partir do primeiro contato com a luz do dia, pela manhã.
+                    </p>
+                </div>
+                <div class="energy-card">
+                    <div class="energy-icon">
+                        <div class="sun-icon"></div>
+                    </div>
+                    <h3 class="energy-title">Durante o dia</h3>
+                    <p class="energy-description">
+                        Até o final da tarde o sistema estará produzindo o suficiente para suprir a demanda elétrica diária e até gerar um excedente.
+                    </p>
+                </div>
+                <div class="energy-card">
+                    <div class="energy-icon">
+                        <div class="sun-icon"></div>
+                    </div>
+                    <h3 class="energy-title">Pela noite</h3>
+                    <p class="energy-description">
+                        Os créditos gerados durante o dia serão usados à noite abatendo o valor excedente na conta de luz da concessionária.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sectors Section -->
+    <section class="sectors">
+        <div class="container">
+            <h2 class="section-title">ATENDEMOS TODOS SETORES</h2>
+            
+            <div class="sectors-grid">
+                <div class="sector-card">
+                    <div class="sector-image">
+                        <img src="/placeholder.svg?height=64&width=64" alt="Residências">
+                    </div>
+                    <div class="sector-content">
+                        <h3 class="sector-title">Residências</h3>
+                        <p class="sector-description">Torne o futuro brilhante e deixe o sol pagar suas contas.</p>
+                    </div>
+                </div>
+                <div class="sector-card">
+                    <div class="sector-image">
+                        <img src="/placeholder.svg?height=64&width=64" alt="Empresas">
+                    </div>
+                    <div class="sector-content">
+                        <h3 class="sector-title">Empresas</h3>
+                        <p class="sector-description">Temos a solução que você precisa para o seu negócio</p>
+                    </div>
+                </div>
+                <div class="sector-card">
+                    <div class="sector-image">
+                        <img src="/placeholder.svg?height=64&width=64" alt="Agronegócio">
+                    </div>
+                    <div class="sector-content">
+                        <h3 class="sector-title">Agronegócio</h3>
+                        <p class="sector-description">Bem-vindo a um mundo mais verde e mais brilhante.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="about-title">Conheça a Soluthi Energy</h2>
+                    <div class="title-underline"></div>
+                    
+                    <div class="about-paragraphs">
+                        <p>O Pensamento incorporado a missão da SOLUTHI é um: "Promover qualidade de vida com sustentabilidade e economia"</p>
+                        <p>Temos esse nome para evidenciar a nossa principal especialidade que é solucionar os problemas do cliente em relação à sua insatisfação no valor das contas de energia, buscando fomentar a economia e o bem-estar com a geração própria de energia.</p>
+                        <p>Acreditamos na qualidade de vida, economia e realização de sonhos por meio da independência energética sustentável. Estamos comprometidos a levar a melhor experiência e relacionamento com nossos clientes entregando uma experiência completa, desde o contato inicial ao pós-venda. Dominamos e implementamos estratégias de eficiência energética para fazer com que o cliente alcance o que almeja.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="/placeholder.svg?height=400&width=600" alt="Trabalhador Soluthi Energy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    O que faz a <span class="text-orange">Energia Solar da Soluthi</span> valer tanto a pena?
+                </h2>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefits-column">
+                    <div class="benefit-card">
+                        <div class="benefit-icon quality-icon">
+                            <div class="icon-inner"></div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3 class="benefit-title">Qualidade</h3>
+                            <p class="benefit-description">
+                                Os sistemas Soluthi têm vida útil de no mínimo 25 anos com baixíssimas manutenções, sendo necessário apenas 1 ou 2 vezes no ano. Além de equipamentos de alta qualidade e uma equipe técnica pronta para te atender em qualquer situação.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon planet-icon">
+                            <div class="icon-inner"></div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3 class="benefit-title">Cuide do planeta</h3>
+                            <p class="benefit-description">
+                                A energia solar é limpa e inesgotável, não impacta nos recursos naturais ou gera poluentes. Ao instalar um sistema fotovoltaico você salva em média 270 árvores de serem cortadas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-column">
+                    <div class="benefit-card">
+                        <div class="benefit-icon profit-icon">
+                            <div class="icon-inner">$</div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3 class="benefit-title">Lucre com energia solar</h3>
+                            <p class="benefit-description">
+                                Você obtém todo o retorno do seu investimento de 3 à 5 anos, e passa no mínimo os próximos 20 anos colocando no bolso o valor da economia gerada. A longo prazo o investimento supera a poupança e o CDI.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon value-icon">
+                            <div class="icon-inner"></div>
+                        </div>
+                        <div class="benefit-content">
+                            <h3 class="benefit-title">Valorização do imóvel</h3>
+                            <p class="benefit-description">
+                                Bancos e financiadoras apoiam o investimento em energias renováveis com linhas de crédito maiores e redução da taxa de juros para pessoa física.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <button class="btn-cta">TENHA ACESSO A UMA CONSULTORIA GRÁTIS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-7TFtpICtbZWuxOkH6nEl0trMIgTKCi.png" alt="Soluthi Energy">
+                </div>
+                <div class="footer-contact">
+                    <h3 class="footer-title">Contatos</h3>
+                    <p class="footer-email">contato@soluthi energy.com.br</p>
+                </div>
+                <div class="footer-social">
+                    <h3 class="footer-title">Redes sociais</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.097.118.112.221.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.746-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-12.013C24.007 5.367 18.641.001.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <button class="whatsapp-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
